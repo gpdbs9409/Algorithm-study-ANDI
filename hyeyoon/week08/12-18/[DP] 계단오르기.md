@@ -22,7 +22,20 @@ if n >= 3:
     dp[2] = max(scores[0], scores[1]) + scores[2]
 
 for i in range(3, n):
-    dp[i] = max(dp[i-2] + scores[i], dp[i-3] + scores[i] + scores[i-1])
+    dp[i] = max(dp[i-2] + scores[i], dp[i-3] + scores[i] + scores[i-1]) #두 칸올라와서 현재의 계단에 도달하거나, 한 칸 올라와서 현재에 도달하거나 하게 됨.  연속된 세 계단을 모두 밟을 수는 없다.라고 문제에 주어졌으므로 `dp[i-3] + scores[i] + scores[i-1]` 를 해야함.
 
 print(dp[n-1])
 ```
+
+
+## 주의할점 
+
+```python
+if n >= 3:
+    dp[2] = max(scores[0], scores[1]) + scores[2]
+```
+
+이런식으로 dp[n]을 호출할때 if로 방어막을 쳐줘야한다.
+DP를 설계할때 일반적으로 dp[0]~dp[2]정도의 초기값은 미리 설정하게 되는데, n이 0이거나 1등이라면 dp[2]를 호출할때 인덱스가 터질 수 있으니 주의해야한다.
+
+DP는 경우의 수를 통제하는 재귀만 찾으면 어렵지 않다. 
