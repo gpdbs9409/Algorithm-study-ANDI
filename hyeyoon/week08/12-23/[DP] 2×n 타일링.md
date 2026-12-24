@@ -1,4 +1,4 @@
-[백준 11726번 2×n 타일링](https://www.acmicpc.net/problem/11726)
+[백준 11726번 2×n 타일링](https://www.acmicpc.net/problem/11726) · 실버 3
 
 ## 문제
 

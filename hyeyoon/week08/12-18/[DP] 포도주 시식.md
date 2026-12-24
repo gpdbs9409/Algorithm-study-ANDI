@@ -1,4 +1,4 @@
-[백준 2156번 포도주 시식](https://www.acmicpc.net/problem/2156)
+[백준 2156번 포도주 시식](https://www.acmicpc.net/problem/2156) · 실버 1
 
 ## 문제
 

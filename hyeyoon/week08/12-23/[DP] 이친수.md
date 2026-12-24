@@ -1,4 +1,4 @@
-[백준 2193번 이친수](https://www.acmicpc.net/problem/2193)
+[백준 2193번 이친수](https://www.acmicpc.net/problem/2193) · 실버 3
 
 ## 문제
 

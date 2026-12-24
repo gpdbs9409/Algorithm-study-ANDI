@@ -1,4 +1,4 @@
-[백준 1463번 1로 만들기](https://www.acmicpc.net/problem/1463)
+[백준 1463번 1로 만들기](https://www.acmicpc.net/problem/1463) · 실버 3
 
 ## 문제
 

@@ -1,4 +1,4 @@
-[백준 12891번 DNA 비밀번호](https://www.acmicpc.net/problem/12891)
+[백준 12891번 DNA 비밀번호](https://www.acmicpc.net/problem/12891) · 실버 2
 
 ## 문제
 

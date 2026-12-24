@@ -1,4 +1,4 @@
-[백준 10844번 쉬운 계단 수](https://www.acmicpc.net/problem/10844)
+[백준 10844번 쉬운 계단 수](https://www.acmicpc.net/problem/10844) · 실버 1
 
 ## 문제
 
